@@ -1,0 +1,6 @@
+<?php
+require_once __DIR__ . '/../usuarios/auth.php';
+require_login();
+require_role(['Administrador']);
+?>
+<?php
